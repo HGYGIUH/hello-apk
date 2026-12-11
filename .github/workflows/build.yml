@@ -23,7 +23,12 @@ jobs:
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
       - name: Assemble debug APK
         run: gradle :app:assembleDebug --no-daemon --stacktrace
+      - name: Read version
+        id: ver
+        run: |
+          V=$(grep -oP 'versionName "\K[^"]+' app/build.gradle)
+          echo "name=$V" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
-          name: hello-apk
+          name: hello-apk-v${{ steps.ver.outputs.name }}
           path: app/build/outputs/apk/debug/app-debug.apk
