@@ -11,11 +11,11 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         TextView tv = new TextView(this);
-        tv.setText("Собрано моим AI-агентом!");
+        tv.setText("Цепочка проверена!");
         tv.setTextSize(22);
         tv.setGravity(Gravity.CENTER);
         tv.setTextColor(Color.WHITE);
-        tv.setBackgroundColor(Color.parseColor("#C62828"));
+        tv.setBackgroundColor(Color.parseColor("#6A1B9A"));
         setContentView(tv);
     }
 }
