@@ -15,7 +15,7 @@ public class MainActivity extends Activity {
         tv.setTextSize(22);
         tv.setGravity(Gravity.CENTER);
         tv.setTextColor(Color.WHITE);
-        tv.setBackgroundColor(Color.parseColor("#2E7D32"));
+        tv.setBackgroundColor(Color.parseColor("#C62828"));
         setContentView(tv);
     }
 }
